@@ -4,7 +4,7 @@
 # Version "dossier" plutôt qu'un seul .exe depuis le 2026-12-04 : démarrage mesuré
 # à 1,5-2 s au lieu de 2,6-3,9 s (l'exe unique décompressait 38 Mo à chaque lancement).
 # Inclut automatiquement le dictionnaire français du correcteur orthographique
-# (piège connu : oublié une fois manuellement, voir CLAUDE.md) et nettoie les
+# (piège connu : oublié une fois manuellement) et nettoie les
 # artefacts de build (build\, *.spec, __pycache__) une fois terminé.
 
 $ErrorActionPreference = "Stop"

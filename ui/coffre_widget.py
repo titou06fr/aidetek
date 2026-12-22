@@ -625,7 +625,7 @@ class CoffreFortWidget(QWidget):
         # N'accepte le nouveau mot de passe EN MÉMOIRE que si l'écriture sur disque a
         # réellement réussi — sinon l'appli afficherait un succès alors que le fichier
         # garde encore l'ancien mot de passe (l'ancien resterait heureusement valide,
-        # mais le message serait trompeur : voir CLAUDE.md, section Coffre fort).
+        # mais le message serait trompeur).
         if not self._ecrire_fichier(nouveau_contenu_fichier):
             self._afficher_message_changement_mdp(
                 "Échec de l'écriture sur le disque : le mot de passe n'a PAS été changé "
