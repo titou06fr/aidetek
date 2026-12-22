@@ -1,0 +1,12 @@
+dist/
+build/
+*.spec
+__pycache__/
+.pytest_cache/
+.claude/
+CLAUDE.md
+notes.json
+phrases.json
+coffre.json
+preferences.json
+*.xlsx
