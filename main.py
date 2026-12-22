@@ -1215,7 +1215,7 @@ class FenetrePrincipale(SansTraces, QMainWindow):
         le fonctionnement (modules, sauvegarde). Même fenêtre thémée (`FenetreInfo`)."""
         texte = (
             f"Console d'aide techniciens\nVersion {VERSION}\n"
-            "Créée par Thierry « T-tøø », avec Claude Code (Anthropic).\n\n"
+            "Créée par Thierry « T-tøø », avec l'aide de Claude (Anthropic).\n\n"
             "Application de bureau pour le suivi de l'observance et de la santé : "
             "calculateurs (IMC, observance PPC), bibliothèque de phrases types pour les "
             "comptes-rendus, notes, aide-mémoire de nommage des documents, et "
