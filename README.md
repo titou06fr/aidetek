@@ -22,7 +22,7 @@ La boîte à outils du technicien : une appli Windows qui réunit six outils uti
 Python 3.12 sous Windows :
 
 ```powershell
-pip install PyQt6 pyspellchecker cryptography
+pip install -r requirements.txt
 python main.py
 ```
 

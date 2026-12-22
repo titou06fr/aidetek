@@ -1,0 +1,4 @@
+# Versions testées avec Python 3.12
+PyQt6==6.12.2
+pyspellchecker==0.9.1
+cryptography==51.0.1
